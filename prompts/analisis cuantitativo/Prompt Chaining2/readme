@@ -1,10 +1,9 @@
-# Prompt Chaining para Análisis Cualitativo con IA 
+# Prompt Chaining
 
 ## Objetivo
-Enfocado en el razonamiento detrás de cada análisis
+Enfocado en el razonamiento detrás de cada análisis.
 
 ## Prompt
-
 Quiero que actúes como un asistente cualitativo experto. Analiza este corpus siguiendo
 un proceso lógico:
 1. Primero, reconoce los límites del corpus (entrevistas, grupos focales,
@@ -17,4 +16,3 @@ clasificación.
 6. Identifica patrones repetitivos y calcula frecuencia.
 7. Compara participantes con presencia/ausencia de cada tema.
 8. Finalmente, presenta las relaciones jerárquicas.
-
