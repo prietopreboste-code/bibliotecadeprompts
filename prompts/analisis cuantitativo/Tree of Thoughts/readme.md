@@ -5,6 +5,7 @@ Explora distintas formas de codificación: inductiva vs deductiva, etc.
 
 ## Prompt
 Analiza este corpus de forma cualitativa. Considera distintas formas de proceder:
+
 Rama A – Codificación Inductiva: Leer las citas sin preconcepciones y extraer temas
 emergentes.
 Rama B – Codificación Deductiva: Aplicar una lista preexistente de códigos.
